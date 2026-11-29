@@ -1,6 +1,6 @@
 "use client";
 import {useEffect,useState,useRef,FormEvent} from "react";
-import {Swords,Flame,ChevronDown,Play,BookOpen,LayoutGrid,UserRound,Settings,Search,Lock,CheckCircle2,Menu,X,UploadCloud,Video,Wallet,Users,Plus,Trash2,Pencil,LogOut,Target,Shield,Zap,Eye,Map,TrendingUp,Clock,Crown,ArrowLeft,Gamepad2,GraduationCap,Check,RefreshCw,AlertCircle} from "lucide-react";
+import {Swords,Flame,ChevronDown,Play,BookOpen,LayoutGrid,UserRound,Settings,Search,Lock,CheckCircle2,Menu,X,UploadCloud,Video,Wallet,Users,Plus,Trash2,Pencil,LogOut,Target,Shield,Zap,Eye,Map as MapIcon,TrendingUp,Clock,Crown,ArrowLeft,Gamepad2,GraduationCap,Check,RefreshCw,AlertCircle} from "lucide-react";
 type Lesson={id:string,title:string,category:string,level:string,description:string,duration:string,premium:number,hasVideo:boolean};
 type Person={id:string,name:string,email:string,role:string,expires:number};
 type Payment={id:string,user_id:string,reference:string,amount:number,status:string,created:number,name?:string,email?:string};
@@ -8,7 +8,7 @@ type Data={user:Person|null,active:boolean,lessons:Lesson[],done:string[],price:
 type Admin={users:Person[],lessons:Lesson[],payments:Payment[],price:number,paymentInstruction:string};
 const roles=["Бүгд","Carry","Mid","Offlane","Soft Support","Hard Support","Macro"];
 const levels=["Анхан","Дунд","Ахисан"];
-const icons=[Swords,Zap,Shield,Flame,Eye,Map];
+const icons=[Swords,Zap,Shield,Flame,Eye,MapIcon];
 const colors=["#f4ad52","#aa8eff","#52b6db","#fa6b62","#62d8aa","#dba05a"];
 const money=(n:number)=>n.toLocaleString("mn-MN")+"₮";
 const date=(n:number)=>new Date(n).toLocaleDateString("mn-MN");
